@@ -35,7 +35,22 @@ Upload your resume and paste a job description to discover:
 - ATS-focused recommendations
 
 ---
+## 📸 Screenshots
 
+### Home
+![Home](screenshots/home.png)
+
+### Resume Analyzer
+![Resume Analyzer](screenshots/resume-analyzer.png)
+
+### Cover Letter
+![Cover Letter](screenshots/cover-letter.png)
+
+### Job Match
+![Job Match](screenshots/job-match.png)
+
+### Summarizer
+![Summarizer](screenshots/summarizer.png)
 ## 🛠️ Tech Stack
 
 ### Frontend
