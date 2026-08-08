@@ -20,7 +20,7 @@ export default function ResumeAnalyzer() {
       setAnalysis("");
 
       const response = await axios.post(
-        "http://localhost:5000/resume",
+        "https://ai-career-toolkit-p6vw.onrender.com/resume",
         formData,
         {
           headers: {
