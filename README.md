@@ -1,32 +1,41 @@
 # 🚀 AI Career Toolkit
 
-An AI-powered career assistant that helps job seekers improve their resumes, analyze job opportunities, summarize text, and generate personalized cover letters.
+An AI-powered career assistant designed to help students and job seekers improve their resumes, understand job requirements, generate personalized cover letters, and summarize text using AI.
 
-## 🌟 Features
+## 🌐 Live Demo
 
-### 📝 AI Text Summarizer
-Paste any article, document, or text and get a concise AI-generated summary.
+**[AI Career Toolkit – Live Website](https://ai-career-toolkit-m4lk5weos-shashank6742s-projects.vercel.app/)**
+
+---
+
+## 📌 Project Overview
+
+Finding a job requires preparing a strong resume, understanding job descriptions, writing professional cover letters, and identifying the skills required for a particular role.
+
+The **AI Career Toolkit** combines these tasks into one web application.
+
+Users can upload their resume, analyze job descriptions, generate personalized cover letters, and summarize text through a simple web interface.
+
+The application uses an AI-powered backend to process the provided information and return useful career-related insights.
+
+---
+
+## ✨ Features
 
 ### 📄 AI Resume Analyzer
+
 Upload a PDF or DOCX resume and receive an AI-powered analysis including:
 
 - Resume score
-- Strengths
+- Resume strengths
 - Weaknesses
 - Missing skills
 - ATS compatibility
 - Improvement suggestions
 
-### ✉️ AI Cover Letter Generator
-Generate a personalized cover letter using:
-
-- Your name
-- Target job role
-- Company name
-- Job description
-
 ### 🎯 ATS Job Match Analyzer
-Upload your resume and paste a job description to discover:
+
+Compare your resume with a target job description and identify:
 
 - Resume/job match score
 - Matching skills
@@ -34,24 +43,26 @@ Upload your resume and paste a job description to discover:
 - Improvement areas
 - ATS-focused recommendations
 
+### ✉️ AI Cover Letter Generator
+
+Generate a personalized cover letter based on:
+
+- Candidate name
+- Target job role
+- Company name
+- Job description
+
+The generated content is tailored to the provided job information.
+
+### 📝 AI Text Summarizer
+
+Enter text or document content and receive a concise AI-generated summary.
+
+This can help users quickly understand lengthy content.
+
 ---
-## 📸 Screenshots
 
-### Home
-![Home](screenshots/home.png)
-
-### Resume Analyzer
-![Resume Analyzer](screenshots/resume-analyzer.png)
-
-### Cover Letter
-![Cover Letter](screenshots/cover-letter.png)
-
-### Job Match
-![Job Match](screenshots/job-match.png)
-
-### Summarizer
-![Summarizer](screenshots/summarizer.png)
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
 ### Frontend
 
@@ -68,45 +79,57 @@ Upload your resume and paste a job description to discover:
 - Express.js
 - Multer
 - Mammoth
-- PDF parsing
-- OpenRouter API
+- PDF Parsing
 
 ### AI
 
-The application uses an AI API through OpenRouter to generate career-related analysis and content.
+- OpenRouter API
+- Large Language Model based text generation and analysis
+
+### Deployment
+
+- Vercel – Frontend deployment
+- Render – Backend deployment
+- GitHub – Source code and version control
 
 ---
 
-## 📁 Project Structure
+## 🏗️ System Architecture
 
 ```text
-AI-Career-Toolkit/
-│
-├── client/
-│   ├── src/
-│   │   ├── pages/
-│   │   │   ├── Home.tsx
-│   │   │   ├── Summarizer.tsx
-│   │   │   ├── ResumeAnalyzer.tsx
-│   │   │   ├── CoverLetter.tsx
-│   │   │   └── JobMatch.tsx
-│   │   │
-│   │   ├── services/
-│   │   │   └── api.ts
-│   │   │
-│   │   └── App.tsx
-│   │
-│   └── package.json
-│
-├── server/
-│   ├── routes/
-│   │   ├── summarize.js
-│   │   ├── resume.js
-│   │   ├── coverletter.js
-│   │   └── jobmatch.js
-│   │
-│   ├── server.js
-│   └── package.json
-│
-├── .gitignore
-└── README.md
+                    ┌─────────────────────┐
+                    │       User          │
+                    │  Mobile / Desktop   │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   React Frontend    │
+                    │   Vite + TypeScript │
+                    └──────────┬──────────┘
+                               │
+                               │ API Requests
+                               ▼
+                    ┌─────────────────────┐
+                    │   Node.js Backend   │
+                    │      Express.js     │
+                    └──────────┬──────────┘
+                               │
+                ┌──────────────┼──────────────┐
+                │              │              │
+                ▼              ▼              ▼
+          Resume Analysis  Job Matching  Cover Letter
+                │              │              │
+                └──────────────┼──────────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │    OpenRouter API   │
+                    │     AI Processing   │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   AI Generated      │
+                    │      Results        │
+                    └─────────────────────┘
